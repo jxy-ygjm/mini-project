@@ -1,0 +1,2837 @@
+{
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.ItineraryResult, Tfl.Api.Presentation.Entities",
+  "journeys": [
+    {
+      "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Journey, Tfl.Api.Presentation.Entities",
+      "startDateTime": "2025-12-03T21:02:00",
+      "duration": 46,
+      "arrivalDateTime": "2025-12-03T21:48:00",
+      "alternativeRoute": false,
+      "legs": [
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 7,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "Walk to Church Lane / Furzedown Road",
+            "detailed": "Walk to Church Lane / Furzedown Road",
+            "steps": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "Moyser Road for 139 metres",
+                "turnDirection": "STRAIGHT",
+                "streetName": "Moyser Road",
+                "distance": 139,
+                "cumulativeDistance": 139,
+                "skyDirection": 134,
+                "skyDirectionDescription": "SouthEast",
+                "cumulativeTravelTime": 113,
+                "latitude": 51.425271000841,
+                "longitude": -0.14881897535299998,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Continue along ",
+                "trackType": "None",
+                "travelTime": 113
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "on to Furzedown Drive, continue for 6 metres",
+                "turnDirection": "RIGHT",
+                "streetName": "Furzedown Drive",
+                "distance": 6,
+                "cumulativeDistance": 145,
+                "skyDirection": 189,
+                "skyDirectionDescription": "South",
+                "cumulativeTravelTime": 119,
+                "latitude": 51.426112411075,
+                "longitude": -0.150280967047,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn right",
+                "trackType": "None",
+                "travelTime": 5
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "on to Crowborough Road, continue for 162 metres",
+                "turnDirection": "LEFT",
+                "streetName": "Crowborough Road",
+                "distance": 162,
+                "cumulativeDistance": 308,
+                "skyDirection": 90,
+                "skyDirectionDescription": "East",
+                "cumulativeTravelTime": 251,
+                "latitude": 51.426175092425005,
+                "longitude": -0.150264051312,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn left",
+                "trackType": "None",
+                "travelTime": 132
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "on to Chillerton Road, continue for 81 metres",
+                "turnDirection": "RIGHT",
+                "streetName": "Chillerton Road",
+                "distance": 81,
+                "cumulativeDistance": 389,
+                "skyDirection": 175,
+                "skyDirectionDescription": "South",
+                "cumulativeTravelTime": 318,
+                "latitude": 51.426203062243,
+                "longitude": -0.152607611067,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn right",
+                "trackType": "None",
+                "travelTime": 66
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "on to Birchwood Road, continue for 63 metres",
+                "turnDirection": "SLIGHT_LEFT",
+                "streetName": "Birchwood Road",
+                "distance": 63,
+                "cumulativeDistance": 453,
+                "skyDirection": 134,
+                "skyDirectionDescription": "SouthEast",
+                "cumulativeTravelTime": 370,
+                "latitude": 51.426932813795,
+                "longitude": -0.152693257881,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Take a slight left",
+                "trackType": "None",
+                "travelTime": 51
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "on to Church Lane, continue for 27 metres",
+                "turnDirection": "LEFT",
+                "streetName": "Church Lane",
+                "distance": 27,
+                "cumulativeDistance": 480,
+                "skyDirection": 65,
+                "skyDirectionDescription": "NorthEast",
+                "cumulativeTravelTime": 392,
+                "latitude": 51.427407608748,
+                "longitude": -0.15314881343199999,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn left",
+                "trackType": "None",
+                "travelTime": 22
+              }
+            ]
+          },
+          "obstacles": [],
+          "departureTime": "2025-12-03T21:02:00",
+          "arrivalTime": "2025-12-03T21:09:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "platformName": "",
+            "icsCode": "99999997",
+            "commonName": "SW16 6SH",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.425147908899,
+            "lon": -0.148996560936
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "490G00002350",
+            "platformName": "->W",
+            "stopLetter": "->W",
+            "icsCode": "1002350",
+            "individualStopId": "490002350HW",
+            "commonName": "Church Lane / Furzedown Road",
+            "placeType": "StopPoint",
+            "additionalProperties": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.AdditionalProperties, Tfl.Api.Presentation.Entities",
+                "category": "Service",
+                "key": "serviceType",
+                "sourceSystemKey": "Journey Planner API",
+                "value": "hailAndRide"
+              }
+            ],
+            "lat": 51.42726834839,
+            "lon": -0.153442126985
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.42514790890, -0.14899656094],[51.42527100084, -0.14881897535],[51.42538179490, -0.14900149441],[51.42565911927, -0.14947935881],[51.42577912616, -0.14967589329],[51.42596362932, -0.14997051547],[51.42602857963, -0.15009735317],[51.42608386228, -0.15018142795],[51.42610274357, -0.15023820373],[51.42611241108, -0.15028096705],[51.42617509243, -0.15026405131],[51.42617599990, -0.15032155303],[51.42618884324, -0.15056557250],[51.42621114279, -0.15254974679],[51.42620306224, -0.15260761107],[51.42691484000, -0.15269398276],[51.42693281380, -0.15269325788],[51.42698809462, -0.15277733747],[51.42701550845, -0.15280500163],[51.42706112264, -0.15284631672],[51.42708876300, -0.15288835670],[51.42710696336, -0.15290200764],[51.42711595026, -0.15290164524],[51.42735323429, -0.15312223591],[51.42737075504, -0.15309275954],[51.42740760875, -0.15314881343],[51.42731396236, -0.15348344294]]",
+            "stopPoints": [],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "",
+              "directions": [
+                ""
+              ],
+              "direction": ""
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "walking",
+            "name": "walking",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "100",
+            "network": ""
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "distance": 480.0,
+          "isDisrupted": false,
+          "hasFixedLocations": true,
+          "scheduledDepartureTime": "2025-12-03T21:02:00",
+          "scheduledArrivalTime": "2025-12-03T21:09:00"
+        },
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 4,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "G1 bus to Tooting Broadway Station",
+            "detailed": "G1 bus towards Battersea, Shaftesbury Estate",
+            "steps": []
+          },
+          "obstacles": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Obstacle, Tfl.Api.Presentation.Entities",
+              "type": "WALKWAY",
+              "incline": "LEVEL",
+              "stopId": 1000234,
+              "position": "AFTER"
+            },
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Obstacle, Tfl.Api.Presentation.Entities",
+              "type": "WALKWAY",
+              "incline": "LEVEL",
+              "stopId": 1000234,
+              "position": "AFTER"
+            },
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Obstacle, Tfl.Api.Presentation.Entities",
+              "type": "ESCALATOR",
+              "incline": "DOWN",
+              "stopId": 1000234,
+              "position": "AFTER"
+            }
+          ],
+          "departureTime": "2025-12-03T21:09:00",
+          "arrivalTime": "2025-12-03T21:13:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "490G00002350",
+            "platformName": "->W",
+            "stopLetter": "->W",
+            "icsCode": "1002350",
+            "individualStopId": "490002350HW",
+            "commonName": "Church Lane / Furzedown Road",
+            "placeType": "StopPoint",
+            "additionalProperties": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.AdditionalProperties, Tfl.Api.Presentation.Entities",
+                "category": "Service",
+                "key": "serviceType",
+                "sourceSystemKey": "Journey Planner API",
+                "value": "hailAndRide"
+              }
+            ],
+            "lat": 51.42726834839,
+            "lon": -0.153442126985
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "platformName": "H",
+            "stopLetter": "H",
+            "icsCode": "1000234",
+            "individualStopId": "490000234H",
+            "commonName": "Tooting Broadway Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.427156036072,
+            "lon": -0.166910902582
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.42731410275, -0.15348099421],[51.42726986764, -0.15360706086],[51.42716379464, -0.15393499678],[51.42713397904, -0.15403459104],[51.42692606964, -0.15467417568],[51.42674067751, -0.15520769504],[51.42659720950, -0.15565809899],[51.42650592132, -0.15594746004],[51.42639257808, -0.15627668447],[51.42621616488, -0.15680407582],[51.42603307125, -0.15742149127],[51.42596670621, -0.15768466430],[51.42585489245, -0.15811724332],[51.42574288745, -0.15856636999],[51.42567543191, -0.15885187932],[51.42557286733, -0.15921517979],[51.42545407027, -0.15965273869],[51.42534149756, -0.16007487781],[51.42518849987, -0.16066286647],[51.42508789840, -0.16111152242],[51.42502500301, -0.16157347884],[51.42483425677, -0.16275977099],[51.42481351895, -0.16289969735],[51.42474882594, -0.16331051304],[51.42472190829, -0.16343486411],[51.42468681124, -0.16353077473],[51.42486658970, -0.16372695941],[51.42503467742, -0.16390592161],[51.42509571467, -0.16396762877],[51.42524310148, -0.16417417710],[51.42536832805, -0.16437255262],[51.42545419447, -0.16452676411],[51.42553186108, -0.16471438873],[51.42563757841, -0.16499927950],[51.42568660303, -0.16510937018],[51.42578632475, -0.16528705115],[51.42589468654, -0.16543648099],[51.42609536828, -0.16565269865],[51.42653657704, -0.16610871749],[51.42660276957, -0.16617813474],[51.42667315913, -0.16625716577],[51.42683896478, -0.16642846767],[51.42694490044, -0.16654362098],[51.42712158006, -0.16672599758],[51.42719659085, -0.16680729080]]",
+            "stopPoints": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "490G00002351",
+                "name": "Church Lane / Lessingham Avenue",
+                "uri": "/StopPoint/490G00002351",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "490G00002352",
+                "name": "Church Lane / Eswyn Road",
+                "uri": "/StopPoint/490G00002352",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "490G00003990",
+                "name": "Bickley Street",
+                "uri": "/StopPoint/490G00003990",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "name": "Tooting Broadway Station",
+                "uri": "/StopPoint/",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              }
+            ],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "G1",
+              "directions": [
+                "Battersea, Shaftesbury Estate"
+              ],
+              "lineIdentifier": {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "g1",
+                "name": "G1",
+                "uri": "/Line/g1",
+                "type": "Line",
+                "crowding": {
+                  "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+                },
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              "direction": "Outbound"
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "bus",
+            "name": "bus",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "3",
+            "network": "tfl"
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "isDisrupted": false,
+          "hasFixedLocations": true,
+          "scheduledDepartureTime": "2025-12-03T21:09:00",
+          "scheduledArrivalTime": "2025-12-03T21:13:00",
+          "interChangeDuration": "5",
+          "interChangePosition": "AFTER"
+        },
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 10,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "Northern line to Stockwell",
+            "detailed": "Northern line towards Edgware Station via Bank",
+            "steps": []
+          },
+          "obstacles": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Obstacle, Tfl.Api.Presentation.Entities",
+              "type": "WALKWAY",
+              "incline": "LEVEL",
+              "stopId": 1000223,
+              "position": "AFTER"
+            }
+          ],
+          "departureTime": "2025-12-03T21:20:00",
+          "arrivalTime": "2025-12-03T21:30:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUTBY",
+            "platformName": "",
+            "icsCode": "1000234",
+            "individualStopId": "9400ZZLUTBY1",
+            "commonName": "Tooting Broadway Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.427843097646,
+            "lon": -0.168293144483
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUSKW",
+            "platformName": "",
+            "icsCode": "1000223",
+            "individualStopId": "9400ZZLUSKW1",
+            "commonName": "Stockwell Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.471845676903,
+            "lon": -0.12293116192699999
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.42784060488, -0.16829451176],[51.42828032466, -0.16785057631],[51.42930896420, -0.16671037361],[51.43110887334, -0.16487415645],[51.43190566194, -0.16411327173],[51.43209209907, -0.16399977000],[51.43255878992, -0.16382597290],[51.43288580349, -0.16366798754],[51.43312981276, -0.16349836629],[51.43380291541, -0.16283316702],[51.43428278244, -0.16223799924],[51.43472512267, -0.16158965375],[51.43490796864, -0.16128176210],[51.43529049579, -0.16054127541],[51.43565325941, -0.15972790615],[51.43582872527, -0.15934548174],[51.43586537339, -0.15927845682],[51.43597986622, -0.15906906225],[51.43640740934, -0.15839579013],[51.43731589410, -0.15729482113],[51.43788871459, -0.15673954643],[51.43929191218, -0.15601872926],[51.44050248538, -0.15525800011],[51.44309208533, -0.15320799063],[51.44346417549, -0.15288690399],[51.44382459397, -0.15258988288],[51.44396898901, -0.15245517014],[51.44438353714, -0.15206841357],[51.44518821290, -0.15135669459],[51.44575393674, -0.15042176196],[51.44598557403, -0.15006198582],[51.44631767627, -0.14966921913],[51.44690886960, -0.14928885266],[51.44760519174, -0.14882348913],[51.44878491675, -0.14812239127],[51.45023971215, -0.14801833466],[51.45113036525, -0.14790054388],[51.45213035975, -0.14788468510],[51.45252302706, -0.14777408804],[51.45277608028, -0.14763761957],[51.45291289260, -0.14754247738],[51.45302682576, -0.14746324535],[51.45327271610, -0.14726618070],[51.45442767343, -0.14615948309],[51.45562537740, -0.14504408674],[51.45716656442, -0.14361486332],[51.45748987360, -0.14333256968],[51.45835819863, -0.14258896895],[51.45953941303, -0.14155869304],[51.46096083011, -0.13942439419],[51.46155583213, -0.13834009330],[51.46175702796, -0.13804197435],[51.46189542247, -0.13784372515],[51.46198727511, -0.13765931801],[51.46204398627, -0.13749879844],[51.46210752827, -0.13729121334],[51.46233917288, -0.13652858340],[51.46290429933, -0.13480019260],[51.46363774002, -0.13281194442],[51.46450650000, -0.13085279815],[51.46472889116, -0.13046392441],[51.46498902795, -0.13010186559],[51.46513427071, -0.12993914613],[51.46516148746, -0.12991496472],[51.46594346407, -0.12922018361],[51.46743488729, -0.12820058934],[51.46800868402, -0.12774877247],[51.46896770502, -0.12661482674],[51.46919150321, -0.12629235553],[51.46989275703, -0.12526927285],[51.47060526807, -0.12433208833],[51.47184748836, -0.12293587152]]",
+            "stopPoints": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUTBC",
+                "name": "Tooting Bec Underground Station",
+                "uri": "/StopPoint/940GZZLUTBC",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUBLM",
+                "name": "Balham Underground Station",
+                "uri": "/StopPoint/940GZZLUBLM",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUCPS",
+                "name": "Clapham South Underground Station",
+                "uri": "/StopPoint/940GZZLUCPS",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUCPC",
+                "name": "Clapham Common Underground Station",
+                "uri": "/StopPoint/940GZZLUCPC",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUCPN",
+                "name": "Clapham North Underground Station",
+                "uri": "/StopPoint/940GZZLUCPN",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUSKW",
+                "name": "Stockwell Underground Station",
+                "uri": "/StopPoint/940GZZLUSKW",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              }
+            ],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "Northern",
+              "directions": [
+                "Edgware Station via Bank"
+              ],
+              "lineIdentifier": {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "northern",
+                "name": "Northern",
+                "uri": "/Line/northern",
+                "type": "Line",
+                "crowding": {
+                  "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+                },
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              "direction": "Outbound"
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "tube",
+            "name": "tube",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "1",
+            "network": "tfl"
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "isDisrupted": false,
+          "hasFixedLocations": true,
+          "scheduledDepartureTime": "2025-12-03T21:20:00",
+          "scheduledArrivalTime": "2025-12-03T21:30:00",
+          "interChangeDuration": "2",
+          "interChangePosition": "AFTER"
+        },
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 9,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "Victoria line to Oxford Circus",
+            "detailed": "Victoria line towards Walthamstow Central",
+            "steps": []
+          },
+          "obstacles": [],
+          "departureTime": "2025-12-03T21:32:00",
+          "arrivalTime": "2025-12-03T21:41:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUSKW",
+            "platformName": "",
+            "icsCode": "1000223",
+            "individualStopId": "9400ZZLUSKW3",
+            "commonName": "Stockwell Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.472014117087,
+            "lon": -0.123341820886
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUOXC",
+            "platformName": "",
+            "icsCode": "1000173",
+            "individualStopId": "9400ZZLUOXC2",
+            "commonName": "Oxford Circus Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.515750166204995,
+            "lon": -0.142313645658
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.47195731532, -0.12316745461],[51.47242760842, -0.12280892905],[51.47289880334, -0.12247654475],[51.47316415656, -0.12224519470],[51.47337105688, -0.12205310519],[51.47351545577, -0.12187207669],[51.47401665927, -0.12135297364],[51.47429707479, -0.12106843310],[51.47471685095, -0.12070947406],[51.47494786357, -0.12056317971],[51.47512189684, -0.12046948220],[51.47548169445, -0.12029585889],[51.47575583158, -0.12018076350],[51.47595133083, -0.12007422798],[51.47610052915, -0.12002446064],[51.47641563677, -0.11994641452],[51.47675176706, -0.11990638431],[51.47702976597, -0.11990316142],[51.47721815433, -0.11991399176],[51.47753275773, -0.11996153854],[51.47870192624, -0.12024468838],[51.47960853092, -0.12050105815],[51.48062146134, -0.12077639781],[51.48108768423, -0.12089721964],[51.48180267697, -0.12107637296],[51.48226951720, -0.12120768895],[51.48283816994, -0.12140179482],[51.48345349836, -0.12166916924],[51.48377498522, -0.12189389275],[51.48399386900, -0.12205139638],[51.48419727019, -0.12221357033],[51.48469746874, -0.12258060825],[51.48472726308, -0.12266666712],[51.48497172752, -0.12307964710],[51.48521475948, -0.12350997412],[51.48588653990, -0.12491743299],[51.48615049841, -0.12547047793],[51.48648085495, -0.12610998936],[51.48771971149, -0.12859588614],[51.48809923388, -0.12948305254],[51.48834183795, -0.13027716576],[51.48856570106, -0.13113139923],[51.48876860122, -0.13200796021],[51.48889068262, -0.13295423469],[51.48892442977, -0.13331166902],[51.48893350111, -0.13339570815],[51.48896477160, -0.13429268847],[51.48898607984, -0.13464138995],[51.48908366048, -0.13623848171],[51.48915081798, -0.13729576566],[51.48922112143, -0.13822328431],[51.48935828033, -0.13917084268],[51.48953386517, -0.13997322944],[51.48978235399, -0.14097288078],[51.49007032494, -0.14185987727],[51.49041586130, -0.14254374208],[51.49094631997, -0.14323580522],[51.49160931132, -0.14369979694],[51.49230498304, -0.14400718424],[51.49274826781, -0.14408944286],[51.49291111565, -0.14412878291],[51.49296666519, -0.14412724716],[51.49360130621, -0.14414670634],[51.49430755029, -0.14407667736],[51.49497604067, -0.14395646094],[51.49534491745, -0.14386008110],[51.49583649698, -0.14365858938],[51.49602067558, -0.14357979401],[51.49620359955, -0.14346719332],[51.49653890685, -0.14323847604],[51.49677220552, -0.14306446926],[51.49692381329, -0.14293724225],[51.49692379539, -0.14293718751],[51.50643639540, -0.14290788750],[51.51575119540, -0.14231928750]]",
+            "stopPoints": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUVXL",
+                "name": "Vauxhall Underground Station",
+                "uri": "/StopPoint/940GZZLUVXL",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUPCO",
+                "name": "Pimlico Underground Station",
+                "uri": "/StopPoint/940GZZLUPCO",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUVIC",
+                "name": "Victoria Underground Station",
+                "uri": "/StopPoint/940GZZLUVIC",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUGPK",
+                "name": "Green Park Underground Station",
+                "uri": "/StopPoint/940GZZLUGPK",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUOXC",
+                "name": "Oxford Circus Underground Station",
+                "uri": "/StopPoint/940GZZLUOXC",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              }
+            ],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "Victoria",
+              "directions": [
+                "Walthamstow Central Underground Station"
+              ],
+              "lineIdentifier": {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "victoria",
+                "name": "Victoria",
+                "uri": "/Line/victoria",
+                "type": "Line",
+                "crowding": {
+                  "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+                },
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              "direction": "Outbound"
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "tube",
+            "name": "tube",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "1",
+            "network": "tfl"
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "isDisrupted": false,
+          "hasFixedLocations": true,
+          "scheduledDepartureTime": "2025-12-03T21:32:00",
+          "scheduledArrivalTime": "2025-12-03T21:41:00"
+        },
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 7,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "Walk to W1B 3AG",
+            "detailed": "Walk to W1B 3AG",
+            "steps": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "Regent Street for 42 metres",
+                "turnDirection": "STRAIGHT",
+                "streetName": "Regent Street",
+                "distance": 42,
+                "cumulativeDistance": 42,
+                "skyDirection": 350,
+                "skyDirectionDescription": "North",
+                "cumulativeTravelTime": 35,
+                "latitude": 51.515749481816,
+                "longitude": -0.142270435033,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Continue along ",
+                "trackType": "None",
+                "travelTime": 35
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "for 3 metres",
+                "turnDirection": "LEFT",
+                "streetName": "",
+                "distance": 3,
+                "cumulativeDistance": 46,
+                "skyDirection": 251,
+                "skyDirectionDescription": "West",
+                "cumulativeTravelTime": 58,
+                "latitude": 51.515378973462,
+                "longitude": -0.142155795365,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn left",
+                "trackType": "None",
+                "travelTime": 22
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "on to Regent Street, continue for 10 metres",
+                "turnDirection": "RIGHT",
+                "streetName": "Regent Street",
+                "distance": 10,
+                "cumulativeDistance": 56,
+                "skyDirection": 348,
+                "skyDirectionDescription": "North",
+                "cumulativeTravelTime": 66,
+                "latitude": 51.515387047576006,
+                "longitude": -0.142097816001,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn right",
+                "trackType": "None",
+                "travelTime": 8
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "for 50 metres",
+                "turnDirection": "SLIGHT_LEFT",
+                "streetName": "",
+                "distance": 50,
+                "cumulativeDistance": 107,
+                "skyDirection": 303,
+                "skyDirectionDescription": "NorthWest",
+                "cumulativeTravelTime": 167,
+                "latitude": 51.515287737463,
+                "longitude": -0.142073031581,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Take a slight left",
+                "trackType": "None",
+                "travelTime": 100
+              }
+            ]
+          },
+          "obstacles": [],
+          "departureTime": "2025-12-03T21:41:00",
+          "arrivalTime": "2025-12-03T21:48:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUOXC",
+            "platformName": "",
+            "icsCode": "1000173",
+            "individualStopId": "9400ZZLUOXC2",
+            "commonName": "Oxford Circus Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.515750166204995,
+            "lon": -0.142313645658
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+            "commonName": "W1B 3AG",
+            "placeType": "StopPoint",
+            "lat": 51.514955773050005,
+            "lon": -0.141553274057
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.51574987777, -0.14226617904],[51.51537533207, -0.14214939806],[51.51538092233, -0.14213143175],[51.51538651258, -0.14209549914],[51.51529147813, -0.14206854968],[51.51528029760, -0.14204160022],[51.51526911706, -0.14200566761],[51.51524116570, -0.14194278554],[51.51522998515, -0.14190685293],[51.51520203376, -0.14184397086],[51.51519644348, -0.14180803825],[51.51493369960, -0.14171820672],[51.51495577305, -0.14155327406]]",
+            "stopPoints": [],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "",
+              "directions": [
+                ""
+              ],
+              "direction": ""
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "walking",
+            "name": "walking",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "100",
+            "network": ""
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "distance": 107.0,
+          "isDisrupted": false,
+          "hasFixedLocations": false,
+          "scheduledDepartureTime": "2025-12-03T21:41:00",
+          "scheduledArrivalTime": "2025-12-03T21:48:00"
+        }
+      ],
+      "fare": {
+        "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.JourneyFare, Tfl.Api.Presentation.Entities",
+        "totalCost": 485,
+        "fares": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Fare, Tfl.Api.Presentation.Entities",
+            "lowZone": 0,
+            "highZone": 0,
+            "cost": 175,
+            "isHopperFare": false,
+            "peak": 0,
+            "offPeak": 0,
+            "taps": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTap, Tfl.Api.Presentation.Entities",
+                "atcoCode": "490G00002350",
+                "tapDetails": {
+                  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTapDetails, Tfl.Api.Presentation.Entities",
+                  "modeType": "Bus",
+                  "validationType": "Entry",
+                  "hostDeviceType": "ETM",
+                  "busRouteId": "g1",
+                  "nationalLocationCode": 0,
+                  "tapTimestamp": "2025-12-03T21:09:00+00:00"
+                }
+              }
+            ]
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Fare, Tfl.Api.Presentation.Entities",
+            "lowZone": 1,
+            "highZone": 3,
+            "cost": 310,
+            "chargeProfileName": "Z1 PM Counterflow",
+            "isHopperFare": false,
+            "chargeLevel": "Off Peak",
+            "peak": 380,
+            "offPeak": 310,
+            "taps": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTap, Tfl.Api.Presentation.Entities",
+                "atcoCode": "940GZZLUTBY",
+                "tapDetails": {
+                  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTapDetails, Tfl.Api.Presentation.Entities",
+                  "modeType": "Rail",
+                  "validationType": "None",
+                  "hostDeviceType": "Gate",
+                  "nationalLocationCode": 727,
+                  "tapTimestamp": "2025-12-03T21:20:00+00:00"
+                }
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTap, Tfl.Api.Presentation.Entities",
+                "atcoCode": "940GZZLUOXC",
+                "tapDetails": {
+                  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTapDetails, Tfl.Api.Presentation.Entities",
+                  "modeType": "Rail",
+                  "validationType": "None",
+                  "hostDeviceType": "Gate",
+                  "nationalLocationCode": 669,
+                  "tapTimestamp": "2025-12-03T21:41:00+00:00"
+                }
+              }
+            ]
+          }
+        ],
+        "caveats": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareCaveat, Tfl.Api.Presentation.Entities",
+            "text": "<p>Fares between two stations may vary depending on the direction of travel, time of day and day of the week.</p><p>We charge higher fares at the busiest times of the day (usually between 06:30 and 09:30, and between 16:00 and 19:00, Monday to Friday).</p><p>When you pay as you go, you must touch your contactless or Oyster card on a yellow reader at the start and end of your journey.</p><p>Some journeys are charged via Zone 1 regardless of the route taken.</p><p>If your journey avoids Zone 1 and you see a pink card reader when changing trains, touch your contactless or Oyster card on it to pay the right fare.</p>",
+            "type": "allRailModes"
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareCaveat, Tfl.Api.Presentation.Entities",
+            "text": "The price shown is a single adult pay as you go fare.",
+            "type": "generic"
+          }
+        ]
+      }
+    },
+    {
+      "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Journey, Tfl.Api.Presentation.Entities",
+      "startDateTime": "2025-12-03T21:04:00",
+      "duration": 51,
+      "arrivalDateTime": "2025-12-03T21:55:00",
+      "alternativeRoute": false,
+      "legs": [
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 10,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "Walk to Nimrod Road",
+            "detailed": "Walk to Nimrod Road",
+            "steps": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "Moyser Road for 91 metres",
+                "turnDirection": "STRAIGHT",
+                "streetName": "Moyser Road",
+                "distance": 91,
+                "cumulativeDistance": 91,
+                "skyDirection": 314,
+                "skyDirectionDescription": "NorthWest",
+                "cumulativeTravelTime": 74,
+                "latitude": 51.425271000841,
+                "longitude": -0.14881897535299998,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Continue along ",
+                "trackType": "None",
+                "travelTime": 74
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "on to Nimrod Road, continue for 531 metres",
+                "turnDirection": "RIGHT",
+                "streetName": "Nimrod Road",
+                "distance": 531,
+                "cumulativeDistance": 622,
+                "skyDirection": 44,
+                "skyDirectionDescription": "NorthEast",
+                "cumulativeTravelTime": 509,
+                "latitude": 51.424698598328,
+                "longitude": -0.147878370127,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn right",
+                "trackType": "None",
+                "travelTime": 434
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "on to Southcroft Road, continue for 15 metres",
+                "turnDirection": "LEFT",
+                "streetName": "Southcroft Road",
+                "distance": 15,
+                "cumulativeDistance": 638,
+                "skyDirection": 296,
+                "skyDirectionDescription": "NorthWest",
+                "cumulativeTravelTime": 521,
+                "latitude": 51.420754881989005,
+                "longitude": -0.15212254238599998,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn left",
+                "trackType": "None",
+                "travelTime": 12
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "for 37 metres",
+                "turnDirection": "RIGHT",
+                "streetName": "",
+                "distance": 37,
+                "cumulativeDistance": 675,
+                "skyDirection": 114,
+                "skyDirectionDescription": "SouthEast",
+                "cumulativeTravelTime": 551,
+                "latitude": 51.420663879770004,
+                "longitude": -0.15205429850100002,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn right",
+                "trackType": "None",
+                "travelTime": 30
+              }
+            ]
+          },
+          "obstacles": [],
+          "departureTime": "2025-12-03T21:04:00",
+          "arrivalTime": "2025-12-03T21:14:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "platformName": "",
+            "icsCode": "99999997",
+            "commonName": "SW16 6SH",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.425147908899,
+            "lon": -0.148996560936
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "490G00010284",
+            "platformName": "G",
+            "stopLetter": "G",
+            "icsCode": "1010284",
+            "individualStopId": "490010284W",
+            "commonName": "Nimrod Road",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.420806387978004,
+            "lon": -0.152537569068
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.42514790890, -0.14899656094],[51.42527100084, -0.14881897535],[51.42517863441, -0.14866448096],[51.42504019793, -0.14843992808],[51.42469859833, -0.14787837013],[51.42447892340, -0.14820370120],[51.42424980650, -0.14850064275],[51.42420555332, -0.14854558326],[51.42417904682, -0.14857542248],[51.42414355343, -0.14860562488],[51.42409884608, -0.14862181565],[51.42392047077, -0.14871532785],[51.42376905602, -0.14880774983],[51.42349545705, -0.14913524835],[51.42283233429, -0.14985244949],[51.42109094480, -0.15176379606],[51.42075488199, -0.15212254239],[51.42070813439, -0.15200936491],[51.42066387977, -0.15205429850],[51.42079740107, -0.15253793146]]",
+            "stopPoints": [],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "",
+              "directions": [
+                ""
+              ],
+              "direction": ""
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "walking",
+            "name": "walking",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "100",
+            "network": ""
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "distance": 675.0,
+          "isDisrupted": false,
+          "hasFixedLocations": true,
+          "scheduledDepartureTime": "2025-12-03T21:04:00",
+          "scheduledArrivalTime": "2025-12-03T21:14:00"
+        },
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 6,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "57 bus to Tooting Bwy /South Thames Coll",
+            "detailed": "57 bus towards Kingston",
+            "steps": []
+          },
+          "obstacles": [],
+          "departureTime": "2025-12-03T21:14:00",
+          "arrivalTime": "2025-12-03T21:20:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "490G00010284",
+            "platformName": "G",
+            "stopLetter": "G",
+            "icsCode": "1010284",
+            "individualStopId": "490010284W",
+            "commonName": "Nimrod Road",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.420806387978004,
+            "lon": -0.152537569068
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "490G000906",
+            "platformName": "K",
+            "stopLetter": "K",
+            "icsCode": "1015513",
+            "individualStopId": "490015513K",
+            "commonName": "Tooting Broadway  / Sth Thames College",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.427230409059,
+            "lon": -0.168792346801
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.42085715424, -0.15249974414],[51.42110039999, -0.15335057771],[51.42148138255, -0.15470722608],[51.42157565200, -0.15503101984],[51.42170298195, -0.15546837576],[51.42174888485, -0.15567666605],[51.42177089547, -0.15575531904],[51.42197242238, -0.15644709587],[51.42214619749, -0.15706131832],[51.42222416310, -0.15731866419],[51.42229695240, -0.15758427377],[51.42238976538, -0.15791668095],[51.42241978843, -0.15801889038],[51.42267524595, -0.15894132268],[51.42278318064, -0.15932971978],[51.42284519231, -0.15953348802],[51.42294405179, -0.15991916698],[51.42298932789, -0.16011095129],[51.42300121114, -0.16018052205],[51.42300350991, -0.16025249144],[51.42299589703, -0.16030601638],[51.42296628418, -0.16046470558],[51.42301442825, -0.16051268342],[51.42308096616, -0.16059242974],[51.42310153494, -0.16062526151],[51.42317493914, -0.16078154104],[51.42335060548, -0.16123117039],[51.42365458299, -0.16208717408],[51.42376511951, -0.16238077196],[51.42384688372, -0.16258289330],[51.42394445708, -0.16276668917],[51.42400271051, -0.16286302636],[51.42409012066, -0.16297790052],[51.42416118847, -0.16305416228],[51.42440010888, -0.16325415671],[51.42451868313, -0.16336282162],[51.42457409646, -0.16341360423],[51.42468681124, -0.16353077473],[51.42486658970, -0.16372695941],[51.42503467742, -0.16390592161],[51.42509571467, -0.16396762877],[51.42524310148, -0.16417417710],[51.42536832805, -0.16437255262],[51.42545419447, -0.16452676411],[51.42553186108, -0.16471438873],[51.42563757841, -0.16499927950],[51.42568660303, -0.16510937018],[51.42578632475, -0.16528705115],[51.42589468654, -0.16543648099],[51.42609536828, -0.16565269865],[51.42660276957, -0.16617813474],[51.42667315913, -0.16625716577],[51.42683896478, -0.16642846767],[51.42694490044, -0.16654362098],[51.42712158006, -0.16672599758],[51.42733243065, -0.16695433445],[51.42750218545, -0.16716547348],[51.42760429903, -0.16732379422],[51.42762802786, -0.16746108481],[51.42774421483, -0.16765682017],[51.42788401474, -0.16784441946],[51.42797947922, -0.16796287444],[51.42794682510, -0.16798518279],[51.42785687233, -0.16805826058],[51.42783930058, -0.16807895863],[51.42779229651, -0.16814398898],[51.42777431808, -0.16825374675],[51.42770451620, -0.16832155855],[51.42755863485, -0.16847555762],[51.42737719389, -0.16867887927],[51.42724832247, -0.16883324517]]",
+            "stopPoints": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "490G00006319",
+                "name": "Eastbourne Road",
+                "uri": "/StopPoint/490G00006319",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "490G00003295",
+                "name": "Amen Corner",
+                "uri": "/StopPoint/490G00003295",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "490G00013709",
+                "name": "Tooting / the Mitre",
+                "uri": "/StopPoint/490G00013709",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "490G00003990",
+                "name": "Bickley Street",
+                "uri": "/StopPoint/490G00003990",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "490G000906",
+                "name": "Tooting Broadway  / Sth Thames College",
+                "uri": "/StopPoint/490G000906",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              }
+            ],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "57",
+              "directions": [
+                "Kingston"
+              ],
+              "lineIdentifier": {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "57",
+                "name": "57",
+                "uri": "/Line/57",
+                "type": "Line",
+                "crowding": {
+                  "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+                },
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              "direction": "Inbound"
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "bus",
+            "name": "bus",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "3",
+            "network": "tfl"
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "isDisrupted": false,
+          "hasFixedLocations": true,
+          "scheduledDepartureTime": "2025-12-03T21:14:00",
+          "scheduledArrivalTime": "2025-12-03T21:20:00"
+        },
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 5,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "Walk to Tooting Broadway Station",
+            "detailed": "Walk to Tooting Broadway Station",
+            "steps": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": " for 86 metres",
+                "turnDirection": "STRAIGHT",
+                "streetName": "",
+                "distance": 86,
+                "cumulativeDistance": 86,
+                "skyDirection": 308,
+                "skyDirectionDescription": "NorthWest",
+                "cumulativeTravelTime": 70,
+                "latitude": 51.427221646681005,
+                "longitude": -0.168807081991,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Continue along ",
+                "trackType": "None",
+                "travelTime": 70
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "for 3 metres",
+                "turnDirection": "RIGHT",
+                "streetName": "",
+                "distance": 3,
+                "cumulativeDistance": 90,
+                "skyDirection": 353,
+                "skyDirectionDescription": "North",
+                "cumulativeTravelTime": 73,
+                "latitude": 51.427739297832,
+                "longitude": -0.167980824342,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn right",
+                "trackType": "None",
+                "travelTime": 2
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "for 25 metres",
+                "turnDirection": "STRAIGHT",
+                "streetName": "",
+                "distance": 25,
+                "cumulativeDistance": 115,
+                "skyDirection": 345,
+                "skyDirectionDescription": "North",
+                "cumulativeTravelTime": 93,
+                "latitude": 51.4277121122,
+                "longitude": -0.167967526636,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Continue along ",
+                "trackType": "None",
+                "travelTime": 20
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "for 27 metres",
+                "turnDirection": "STRAIGHT",
+                "streetName": "",
+                "distance": 27,
+                "cumulativeDistance": 142,
+                "skyDirection": 122,
+                "skyDirectionDescription": "SouthEast",
+                "cumulativeTravelTime": 185,
+                "latitude": 51.427568994695,
+                "longitude": -0.16801640586299998,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Continue along ",
+                "trackType": "None",
+                "travelTime": 92
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "for 17 metres",
+                "turnDirection": "RIGHT",
+                "streetName": "",
+                "distance": 17,
+                "cumulativeDistance": 159,
+                "skyDirection": 206,
+                "skyDirectionDescription": "SouthWest",
+                "cumulativeTravelTime": 199,
+                "latitude": 51.42769998,
+                "longitude": -0.168342022846,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn right",
+                "trackType": "None",
+                "travelTime": 14
+              }
+            ]
+          },
+          "obstacles": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Obstacle, Tfl.Api.Presentation.Entities",
+              "type": "WALKWAY",
+              "incline": "LEVEL",
+              "stopId": 1015513,
+              "position": "IDEST"
+            },
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Obstacle, Tfl.Api.Presentation.Entities",
+              "type": "WALKWAY",
+              "incline": "LEVEL",
+              "stopId": 1000234,
+              "position": "IDEST"
+            },
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Obstacle, Tfl.Api.Presentation.Entities",
+              "type": "ESCALATOR",
+              "incline": "DOWN",
+              "stopId": 1000234,
+              "position": "IDEST"
+            }
+          ],
+          "departureTime": "2025-12-03T21:20:00",
+          "arrivalTime": "2025-12-03T21:25:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "490G000906",
+            "platformName": "K",
+            "stopLetter": "K",
+            "icsCode": "1015513",
+            "individualStopId": "490015513K",
+            "commonName": "Tooting Broadway  / Sth Thames College",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.427230409059,
+            "lon": -0.168792346801
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUTBY",
+            "platformName": "",
+            "icsCode": "1000234",
+            "individualStopId": "9400ZZLUTBY1",
+            "commonName": "Tooting Broadway Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.427843097646,
+            "lon": -0.168293144483
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.42722259534, -0.16880558756],[51.42721005687, -0.16878444629],[51.42719885472, -0.16875749684],[51.42756852401, -0.16832630550],[51.42768614543, -0.16816460875],[51.42770294846, -0.16814664244],[51.42771975149, -0.16809274353],[51.42773095351, -0.16802986146],[51.42773655451, -0.16797596254],[51.42770854947, -0.16796697939],[51.42756852401, -0.16791308047],[51.42754051887, -0.16793104677],[51.42756852401, -0.16801189515],[51.42769734745, -0.16833528865],[51.42773095351, -0.16829935604],[51.42774775653, -0.16834427181],[51.42782056953, -0.16826342343]]",
+            "stopPoints": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "name": "Tooting Broadway Station",
+                "uri": "/StopPoint/",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              }
+            ],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "",
+              "directions": [
+                ""
+              ],
+              "direction": ""
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "walking",
+            "name": "walking",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "99",
+            "network": ""
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "distance": 159.0,
+          "isDisrupted": false,
+          "hasFixedLocations": true,
+          "scheduledDepartureTime": "2025-12-03T21:20:00",
+          "scheduledArrivalTime": "2025-12-03T21:25:00",
+          "interChangeDuration": "5",
+          "interChangePosition": "IDEST"
+        },
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 10,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "Northern line to Stockwell",
+            "detailed": "Northern line towards Edgware Station via Bank",
+            "steps": []
+          },
+          "obstacles": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Obstacle, Tfl.Api.Presentation.Entities",
+              "type": "WALKWAY",
+              "incline": "LEVEL",
+              "stopId": 1000223,
+              "position": "AFTER"
+            }
+          ],
+          "departureTime": "2025-12-03T21:26:00",
+          "arrivalTime": "2025-12-03T21:36:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUTBY",
+            "platformName": "",
+            "icsCode": "1000234",
+            "individualStopId": "9400ZZLUTBY1",
+            "commonName": "Tooting Broadway Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.427843097646,
+            "lon": -0.168293144483
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUSKW",
+            "platformName": "",
+            "icsCode": "1000223",
+            "individualStopId": "9400ZZLUSKW1",
+            "commonName": "Stockwell Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.471845676903,
+            "lon": -0.12293116192699999
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.42784060488, -0.16829451176],[51.42828032466, -0.16785057631],[51.42930896420, -0.16671037361],[51.43110887334, -0.16487415645],[51.43190566194, -0.16411327173],[51.43209209907, -0.16399977000],[51.43255878992, -0.16382597290],[51.43288580349, -0.16366798754],[51.43312981276, -0.16349836629],[51.43380291541, -0.16283316702],[51.43428278244, -0.16223799924],[51.43472512267, -0.16158965375],[51.43490796864, -0.16128176210],[51.43529049579, -0.16054127541],[51.43565325941, -0.15972790615],[51.43582872527, -0.15934548174],[51.43586537339, -0.15927845682],[51.43597986622, -0.15906906225],[51.43640740934, -0.15839579013],[51.43731589410, -0.15729482113],[51.43788871459, -0.15673954643],[51.43929191218, -0.15601872926],[51.44050248538, -0.15525800011],[51.44309208533, -0.15320799063],[51.44346417549, -0.15288690399],[51.44382459397, -0.15258988288],[51.44396898901, -0.15245517014],[51.44438353714, -0.15206841357],[51.44518821290, -0.15135669459],[51.44575393674, -0.15042176196],[51.44598557403, -0.15006198582],[51.44631767627, -0.14966921913],[51.44690886960, -0.14928885266],[51.44760519174, -0.14882348913],[51.44878491675, -0.14812239127],[51.45023971215, -0.14801833466],[51.45113036525, -0.14790054388],[51.45213035975, -0.14788468510],[51.45252302706, -0.14777408804],[51.45277608028, -0.14763761957],[51.45291289260, -0.14754247738],[51.45302682576, -0.14746324535],[51.45327271610, -0.14726618070],[51.45442767343, -0.14615948309],[51.45562537740, -0.14504408674],[51.45716656442, -0.14361486332],[51.45748987360, -0.14333256968],[51.45835819863, -0.14258896895],[51.45953941303, -0.14155869304],[51.46096083011, -0.13942439419],[51.46155583213, -0.13834009330],[51.46175702796, -0.13804197435],[51.46189542247, -0.13784372515],[51.46198727511, -0.13765931801],[51.46204398627, -0.13749879844],[51.46210752827, -0.13729121334],[51.46233917288, -0.13652858340],[51.46290429933, -0.13480019260],[51.46363774002, -0.13281194442],[51.46450650000, -0.13085279815],[51.46472889116, -0.13046392441],[51.46498902795, -0.13010186559],[51.46513427071, -0.12993914613],[51.46516148746, -0.12991496472],[51.46594346407, -0.12922018361],[51.46743488729, -0.12820058934],[51.46800868402, -0.12774877247],[51.46896770502, -0.12661482674],[51.46919150321, -0.12629235553],[51.46989275703, -0.12526927285],[51.47060526807, -0.12433208833],[51.47184748836, -0.12293587152]]",
+            "stopPoints": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUTBC",
+                "name": "Tooting Bec Underground Station",
+                "uri": "/StopPoint/940GZZLUTBC",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUBLM",
+                "name": "Balham Underground Station",
+                "uri": "/StopPoint/940GZZLUBLM",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUCPS",
+                "name": "Clapham South Underground Station",
+                "uri": "/StopPoint/940GZZLUCPS",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUCPC",
+                "name": "Clapham Common Underground Station",
+                "uri": "/StopPoint/940GZZLUCPC",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUCPN",
+                "name": "Clapham North Underground Station",
+                "uri": "/StopPoint/940GZZLUCPN",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUSKW",
+                "name": "Stockwell Underground Station",
+                "uri": "/StopPoint/940GZZLUSKW",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              }
+            ],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "Northern",
+              "directions": [
+                "Edgware Station via Bank"
+              ],
+              "lineIdentifier": {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "northern",
+                "name": "Northern",
+                "uri": "/Line/northern",
+                "type": "Line",
+                "crowding": {
+                  "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+                },
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              "direction": "Outbound"
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "tube",
+            "name": "tube",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "1",
+            "network": "tfl"
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "isDisrupted": false,
+          "hasFixedLocations": true,
+          "scheduledDepartureTime": "2025-12-03T21:26:00",
+          "scheduledArrivalTime": "2025-12-03T21:36:00",
+          "interChangeDuration": "2",
+          "interChangePosition": "AFTER"
+        },
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 9,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "Victoria line to Oxford Circus",
+            "detailed": "Victoria line towards Walthamstow Central",
+            "steps": []
+          },
+          "obstacles": [],
+          "departureTime": "2025-12-03T21:39:00",
+          "arrivalTime": "2025-12-03T21:48:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUSKW",
+            "platformName": "",
+            "icsCode": "1000223",
+            "individualStopId": "9400ZZLUSKW3",
+            "commonName": "Stockwell Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.472014117087,
+            "lon": -0.123341820886
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUOXC",
+            "platformName": "",
+            "icsCode": "1000173",
+            "individualStopId": "9400ZZLUOXC2",
+            "commonName": "Oxford Circus Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.515750166204995,
+            "lon": -0.142313645658
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.47195731532, -0.12316745461],[51.47242760842, -0.12280892905],[51.47289880334, -0.12247654475],[51.47316415656, -0.12224519470],[51.47337105688, -0.12205310519],[51.47351545577, -0.12187207669],[51.47401665927, -0.12135297364],[51.47429707479, -0.12106843310],[51.47471685095, -0.12070947406],[51.47494786357, -0.12056317971],[51.47512189684, -0.12046948220],[51.47548169445, -0.12029585889],[51.47575583158, -0.12018076350],[51.47595133083, -0.12007422798],[51.47610052915, -0.12002446064],[51.47641563677, -0.11994641452],[51.47675176706, -0.11990638431],[51.47702976597, -0.11990316142],[51.47721815433, -0.11991399176],[51.47753275773, -0.11996153854],[51.47870192624, -0.12024468838],[51.47960853092, -0.12050105815],[51.48062146134, -0.12077639781],[51.48108768423, -0.12089721964],[51.48180267697, -0.12107637296],[51.48226951720, -0.12120768895],[51.48283816994, -0.12140179482],[51.48345349836, -0.12166916924],[51.48377498522, -0.12189389275],[51.48399386900, -0.12205139638],[51.48419727019, -0.12221357033],[51.48469746874, -0.12258060825],[51.48472726308, -0.12266666712],[51.48497172752, -0.12307964710],[51.48521475948, -0.12350997412],[51.48588653990, -0.12491743299],[51.48615049841, -0.12547047793],[51.48648085495, -0.12610998936],[51.48771971149, -0.12859588614],[51.48809923388, -0.12948305254],[51.48834183795, -0.13027716576],[51.48856570106, -0.13113139923],[51.48876860122, -0.13200796021],[51.48889068262, -0.13295423469],[51.48892442977, -0.13331166902],[51.48893350111, -0.13339570815],[51.48896477160, -0.13429268847],[51.48898607984, -0.13464138995],[51.48908366048, -0.13623848171],[51.48915081798, -0.13729576566],[51.48922112143, -0.13822328431],[51.48935828033, -0.13917084268],[51.48953386517, -0.13997322944],[51.48978235399, -0.14097288078],[51.49007032494, -0.14185987727],[51.49041586130, -0.14254374208],[51.49094631997, -0.14323580522],[51.49160931132, -0.14369979694],[51.49230498304, -0.14400718424],[51.49274826781, -0.14408944286],[51.49291111565, -0.14412878291],[51.49296666519, -0.14412724716],[51.49360130621, -0.14414670634],[51.49430755029, -0.14407667736],[51.49497604067, -0.14395646094],[51.49534491745, -0.14386008110],[51.49583649698, -0.14365858938],[51.49602067558, -0.14357979401],[51.49620359955, -0.14346719332],[51.49653890685, -0.14323847604],[51.49677220552, -0.14306446926],[51.49692381329, -0.14293724225],[51.49692379539, -0.14293718751],[51.50643639540, -0.14290788750],[51.51575119540, -0.14231928750]]",
+            "stopPoints": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUVXL",
+                "name": "Vauxhall Underground Station",
+                "uri": "/StopPoint/940GZZLUVXL",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUPCO",
+                "name": "Pimlico Underground Station",
+                "uri": "/StopPoint/940GZZLUPCO",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUVIC",
+                "name": "Victoria Underground Station",
+                "uri": "/StopPoint/940GZZLUVIC",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUGPK",
+                "name": "Green Park Underground Station",
+                "uri": "/StopPoint/940GZZLUGPK",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUOXC",
+                "name": "Oxford Circus Underground Station",
+                "uri": "/StopPoint/940GZZLUOXC",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              }
+            ],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "Victoria",
+              "directions": [
+                "Walthamstow Central Underground Station"
+              ],
+              "lineIdentifier": {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "victoria",
+                "name": "Victoria",
+                "uri": "/Line/victoria",
+                "type": "Line",
+                "crowding": {
+                  "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+                },
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              "direction": "Outbound"
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "tube",
+            "name": "tube",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "1",
+            "network": "tfl"
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "isDisrupted": false,
+          "hasFixedLocations": true,
+          "scheduledDepartureTime": "2025-12-03T21:39:00",
+          "scheduledArrivalTime": "2025-12-03T21:48:00"
+        },
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 7,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "Walk to W1B 3AG",
+            "detailed": "Walk to W1B 3AG",
+            "steps": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "Regent Street for 42 metres",
+                "turnDirection": "STRAIGHT",
+                "streetName": "Regent Street",
+                "distance": 42,
+                "cumulativeDistance": 42,
+                "skyDirection": 350,
+                "skyDirectionDescription": "North",
+                "cumulativeTravelTime": 35,
+                "latitude": 51.515749481816,
+                "longitude": -0.142270435033,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Continue along ",
+                "trackType": "None",
+                "travelTime": 35
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "for 3 metres",
+                "turnDirection": "LEFT",
+                "streetName": "",
+                "distance": 3,
+                "cumulativeDistance": 46,
+                "skyDirection": 251,
+                "skyDirectionDescription": "West",
+                "cumulativeTravelTime": 58,
+                "latitude": 51.515378973462,
+                "longitude": -0.142155795365,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn left",
+                "trackType": "None",
+                "travelTime": 22
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "on to Regent Street, continue for 10 metres",
+                "turnDirection": "RIGHT",
+                "streetName": "Regent Street",
+                "distance": 10,
+                "cumulativeDistance": 56,
+                "skyDirection": 348,
+                "skyDirectionDescription": "North",
+                "cumulativeTravelTime": 66,
+                "latitude": 51.515387047576006,
+                "longitude": -0.142097816001,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn right",
+                "trackType": "None",
+                "travelTime": 8
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "for 50 metres",
+                "turnDirection": "SLIGHT_LEFT",
+                "streetName": "",
+                "distance": 50,
+                "cumulativeDistance": 107,
+                "skyDirection": 303,
+                "skyDirectionDescription": "NorthWest",
+                "cumulativeTravelTime": 167,
+                "latitude": 51.515287737463,
+                "longitude": -0.142073031581,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Take a slight left",
+                "trackType": "None",
+                "travelTime": 100
+              }
+            ]
+          },
+          "obstacles": [],
+          "departureTime": "2025-12-03T21:48:00",
+          "arrivalTime": "2025-12-03T21:55:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUOXC",
+            "platformName": "",
+            "icsCode": "1000173",
+            "individualStopId": "9400ZZLUOXC2",
+            "commonName": "Oxford Circus Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.515750166204995,
+            "lon": -0.142313645658
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+            "commonName": "W1B 3AG",
+            "placeType": "StopPoint",
+            "lat": 51.514955773050005,
+            "lon": -0.141553274057
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.51574987777, -0.14226617904],[51.51537533207, -0.14214939806],[51.51538092233, -0.14213143175],[51.51538651258, -0.14209549914],[51.51529147813, -0.14206854968],[51.51528029760, -0.14204160022],[51.51526911706, -0.14200566761],[51.51524116570, -0.14194278554],[51.51522998515, -0.14190685293],[51.51520203376, -0.14184397086],[51.51519644348, -0.14180803825],[51.51493369960, -0.14171820672],[51.51495577305, -0.14155327406]]",
+            "stopPoints": [],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "",
+              "directions": [
+                ""
+              ],
+              "direction": ""
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "walking",
+            "name": "walking",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "100",
+            "network": ""
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "distance": 107.0,
+          "isDisrupted": false,
+          "hasFixedLocations": false,
+          "scheduledDepartureTime": "2025-12-03T21:48:00",
+          "scheduledArrivalTime": "2025-12-03T21:55:00"
+        }
+      ],
+      "fare": {
+        "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.JourneyFare, Tfl.Api.Presentation.Entities",
+        "totalCost": 485,
+        "fares": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Fare, Tfl.Api.Presentation.Entities",
+            "lowZone": 0,
+            "highZone": 0,
+            "cost": 175,
+            "isHopperFare": false,
+            "peak": 0,
+            "offPeak": 0,
+            "taps": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTap, Tfl.Api.Presentation.Entities",
+                "atcoCode": "490G00010284",
+                "tapDetails": {
+                  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTapDetails, Tfl.Api.Presentation.Entities",
+                  "modeType": "Bus",
+                  "validationType": "Entry",
+                  "hostDeviceType": "ETM",
+                  "busRouteId": "57",
+                  "nationalLocationCode": 0,
+                  "tapTimestamp": "2025-12-03T21:14:00+00:00"
+                }
+              }
+            ]
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Fare, Tfl.Api.Presentation.Entities",
+            "lowZone": 1,
+            "highZone": 3,
+            "cost": 310,
+            "chargeProfileName": "Z1 PM Counterflow",
+            "isHopperFare": false,
+            "chargeLevel": "Off Peak",
+            "peak": 380,
+            "offPeak": 310,
+            "taps": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTap, Tfl.Api.Presentation.Entities",
+                "atcoCode": "940GZZLUTBY",
+                "tapDetails": {
+                  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTapDetails, Tfl.Api.Presentation.Entities",
+                  "modeType": "Rail",
+                  "validationType": "None",
+                  "hostDeviceType": "Gate",
+                  "nationalLocationCode": 727,
+                  "tapTimestamp": "2025-12-03T21:26:00+00:00"
+                }
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTap, Tfl.Api.Presentation.Entities",
+                "atcoCode": "940GZZLUOXC",
+                "tapDetails": {
+                  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTapDetails, Tfl.Api.Presentation.Entities",
+                  "modeType": "Rail",
+                  "validationType": "None",
+                  "hostDeviceType": "Gate",
+                  "nationalLocationCode": 669,
+                  "tapTimestamp": "2025-12-03T21:48:00+00:00"
+                }
+              }
+            ]
+          }
+        ],
+        "caveats": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareCaveat, Tfl.Api.Presentation.Entities",
+            "text": "<p>Fares between two stations may vary depending on the direction of travel, time of day and day of the week.</p><p>We charge higher fares at the busiest times of the day (usually between 06:30 and 09:30, and between 16:00 and 19:00, Monday to Friday).</p><p>When you pay as you go, you must touch your contactless or Oyster card on a yellow reader at the start and end of your journey.</p><p>Some journeys are charged via Zone 1 regardless of the route taken.</p><p>If your journey avoids Zone 1 and you see a pink card reader when changing trains, touch your contactless or Oyster card on it to pay the right fare.</p>",
+            "type": "allRailModes"
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareCaveat, Tfl.Api.Presentation.Entities",
+            "text": "The price shown is a single adult pay as you go fare.",
+            "type": "generic"
+          }
+        ]
+      }
+    },
+    {
+      "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Journey, Tfl.Api.Presentation.Entities",
+      "startDateTime": "2025-12-03T21:08:00",
+      "duration": 49,
+      "arrivalDateTime": "2025-12-03T21:57:00",
+      "alternativeRoute": false,
+      "legs": [
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 10,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "Walk to Nimrod Road",
+            "detailed": "Walk to Nimrod Road",
+            "steps": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "Moyser Road for 91 metres",
+                "turnDirection": "STRAIGHT",
+                "streetName": "Moyser Road",
+                "distance": 91,
+                "cumulativeDistance": 91,
+                "skyDirection": 314,
+                "skyDirectionDescription": "NorthWest",
+                "cumulativeTravelTime": 74,
+                "latitude": 51.425271000841,
+                "longitude": -0.14881897535299998,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Continue along ",
+                "trackType": "None",
+                "travelTime": 74
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "on to Nimrod Road, continue for 531 metres",
+                "turnDirection": "RIGHT",
+                "streetName": "Nimrod Road",
+                "distance": 531,
+                "cumulativeDistance": 622,
+                "skyDirection": 44,
+                "skyDirectionDescription": "NorthEast",
+                "cumulativeTravelTime": 509,
+                "latitude": 51.424698598328,
+                "longitude": -0.147878370127,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn right",
+                "trackType": "None",
+                "travelTime": 434
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "on to Southcroft Road, continue for 15 metres",
+                "turnDirection": "LEFT",
+                "streetName": "Southcroft Road",
+                "distance": 15,
+                "cumulativeDistance": 638,
+                "skyDirection": 296,
+                "skyDirectionDescription": "NorthWest",
+                "cumulativeTravelTime": 521,
+                "latitude": 51.420754881989005,
+                "longitude": -0.15212254238599998,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn left",
+                "trackType": "None",
+                "travelTime": 12
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "for 37 metres",
+                "turnDirection": "RIGHT",
+                "streetName": "",
+                "distance": 37,
+                "cumulativeDistance": 675,
+                "skyDirection": 114,
+                "skyDirectionDescription": "SouthEast",
+                "cumulativeTravelTime": 551,
+                "latitude": 51.420663879770004,
+                "longitude": -0.15205429850100002,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn right",
+                "trackType": "None",
+                "travelTime": 30
+              }
+            ]
+          },
+          "obstacles": [],
+          "departureTime": "2025-12-03T21:08:00",
+          "arrivalTime": "2025-12-03T21:18:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "platformName": "",
+            "icsCode": "99999997",
+            "commonName": "SW16 6SH",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.425147908899,
+            "lon": -0.148996560936
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "490G00010284",
+            "platformName": "G",
+            "stopLetter": "G",
+            "icsCode": "1010284",
+            "individualStopId": "490010284W",
+            "commonName": "Nimrod Road",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.420806387978004,
+            "lon": -0.152537569068
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.42514790890, -0.14899656094],[51.42527100084, -0.14881897535],[51.42517863441, -0.14866448096],[51.42504019793, -0.14843992808],[51.42469859833, -0.14787837013],[51.42447892340, -0.14820370120],[51.42424980650, -0.14850064275],[51.42420555332, -0.14854558326],[51.42417904682, -0.14857542248],[51.42414355343, -0.14860562488],[51.42409884608, -0.14862181565],[51.42392047077, -0.14871532785],[51.42376905602, -0.14880774983],[51.42349545705, -0.14913524835],[51.42283233429, -0.14985244949],[51.42109094480, -0.15176379606],[51.42075488199, -0.15212254239],[51.42070813439, -0.15200936491],[51.42066387977, -0.15205429850],[51.42079740107, -0.15253793146]]",
+            "stopPoints": [],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "",
+              "directions": [
+                ""
+              ],
+              "direction": ""
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "walking",
+            "name": "walking",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "100",
+            "network": ""
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "distance": 675.0,
+          "isDisrupted": false,
+          "hasFixedLocations": true,
+          "scheduledDepartureTime": "2025-12-03T21:08:00",
+          "scheduledArrivalTime": "2025-12-03T21:18:00"
+        },
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 4,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "333 bus to Tooting Broadway Station",
+            "detailed": "333 bus towards Tooting Broadway",
+            "steps": []
+          },
+          "obstacles": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Obstacle, Tfl.Api.Presentation.Entities",
+              "type": "WALKWAY",
+              "incline": "LEVEL",
+              "stopId": 1000234,
+              "position": "AFTER"
+            },
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Obstacle, Tfl.Api.Presentation.Entities",
+              "type": "WALKWAY",
+              "incline": "LEVEL",
+              "stopId": 1000234,
+              "position": "AFTER"
+            },
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Obstacle, Tfl.Api.Presentation.Entities",
+              "type": "ESCALATOR",
+              "incline": "DOWN",
+              "stopId": 1000234,
+              "position": "AFTER"
+            }
+          ],
+          "departureTime": "2025-12-03T21:18:00",
+          "arrivalTime": "2025-12-03T21:22:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "490G00010284",
+            "platformName": "G",
+            "stopLetter": "G",
+            "icsCode": "1010284",
+            "individualStopId": "490010284W",
+            "commonName": "Nimrod Road",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.420806387978004,
+            "lon": -0.152537569068
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "490000234W1",
+            "platformName": "",
+            "stopLetter": "R",
+            "icsCode": "1000234",
+            "individualStopId": "490000234W1",
+            "commonName": "Tooting Broadway Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.42686350627201,
+            "lon": -0.16660614421699999
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.42085715424, -0.15249974414],[51.42110039999, -0.15335057771],[51.42148138255, -0.15470722608],[51.42157565200, -0.15503101984],[51.42170298195, -0.15546837576],[51.42174888485, -0.15567666605],[51.42177089547, -0.15575531904],[51.42197242238, -0.15644709587],[51.42214619749, -0.15706131832],[51.42222416310, -0.15731866419],[51.42229695240, -0.15758427377],[51.42238976538, -0.15791668095],[51.42241978843, -0.15801889038],[51.42267524595, -0.15894132268],[51.42278318064, -0.15932971978],[51.42284519231, -0.15953348802],[51.42294405179, -0.15991916698],[51.42298932789, -0.16011095129],[51.42300121114, -0.16018052205],[51.42300350991, -0.16025249144],[51.42299589703, -0.16030601638],[51.42296628418, -0.16046470558],[51.42301442825, -0.16051268342],[51.42308096616, -0.16059242974],[51.42310153494, -0.16062526151],[51.42317493914, -0.16078154104],[51.42335060548, -0.16123117039],[51.42365458299, -0.16208717408],[51.42376511951, -0.16238077196],[51.42384688372, -0.16258289330],[51.42394445708, -0.16276668917],[51.42400271051, -0.16286302636],[51.42409012066, -0.16297790052],[51.42416118847, -0.16305416228],[51.42440010888, -0.16325415671],[51.42451868313, -0.16336282162],[51.42457409646, -0.16341360423],[51.42468681124, -0.16353077473],[51.42486658970, -0.16372695941],[51.42503467742, -0.16390592161],[51.42509571467, -0.16396762877],[51.42524310148, -0.16417417710],[51.42536832805, -0.16437255262],[51.42545419447, -0.16452676411],[51.42553186108, -0.16471438873],[51.42563757841, -0.16499927950],[51.42568660303, -0.16510937018],[51.42578632475, -0.16528705115],[51.42589468654, -0.16543648099],[51.42609536828, -0.16565269865],[51.42660276957, -0.16617813474],[51.42667315913, -0.16625716577],[51.42683896478, -0.16642846767],[51.42694490044, -0.16654362098],[51.42692450887, -0.16664719438]]",
+            "stopPoints": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "490G00006319",
+                "name": "Eastbourne Road",
+                "uri": "/StopPoint/490G00006319",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "490G00003295",
+                "name": "Amen Corner",
+                "uri": "/StopPoint/490G00003295",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "490G00013709",
+                "name": "Tooting / the Mitre",
+                "uri": "/StopPoint/490G00013709",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "490G00003990",
+                "name": "Bickley Street",
+                "uri": "/StopPoint/490G00003990",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "490000234W1",
+                "name": "Tooting Broadway Station",
+                "uri": "/StopPoint/490000234W1",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              }
+            ],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "333",
+              "directions": [
+                "Tooting Broadway"
+              ],
+              "lineIdentifier": {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "333",
+                "name": "333",
+                "uri": "/Line/333",
+                "type": "Line",
+                "crowding": {
+                  "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+                },
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              "direction": "Inbound"
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "bus",
+            "name": "bus",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "3",
+            "network": "tfl"
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "isDisrupted": false,
+          "hasFixedLocations": true,
+          "scheduledDepartureTime": "2025-12-03T21:18:00",
+          "scheduledArrivalTime": "2025-12-03T21:22:00",
+          "interChangeDuration": "5",
+          "interChangePosition": "AFTER"
+        },
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 10,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "Northern line to Stockwell",
+            "detailed": "Northern line towards Mill Hill East Station via Bank",
+            "steps": []
+          },
+          "obstacles": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Obstacle, Tfl.Api.Presentation.Entities",
+              "type": "WALKWAY",
+              "incline": "LEVEL",
+              "stopId": 1000223,
+              "position": "AFTER"
+            }
+          ],
+          "departureTime": "2025-12-03T21:29:00",
+          "arrivalTime": "2025-12-03T21:39:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUTBY",
+            "platformName": "",
+            "icsCode": "1000234",
+            "individualStopId": "9400ZZLUTBY1",
+            "commonName": "Tooting Broadway Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.427843097646,
+            "lon": -0.168293144483
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUSKW",
+            "platformName": "",
+            "icsCode": "1000223",
+            "individualStopId": "9400ZZLUSKW1",
+            "commonName": "Stockwell Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.471845676903,
+            "lon": -0.12293116192699999
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.42784060488, -0.16829451176],[51.42828032466, -0.16785057631],[51.42930896420, -0.16671037361],[51.43110887334, -0.16487415645],[51.43190566194, -0.16411327173],[51.43209209907, -0.16399977000],[51.43255878992, -0.16382597290],[51.43288580349, -0.16366798754],[51.43312981276, -0.16349836629],[51.43380291541, -0.16283316702],[51.43428278244, -0.16223799924],[51.43472512267, -0.16158965375],[51.43490796864, -0.16128176210],[51.43529049579, -0.16054127541],[51.43565325941, -0.15972790615],[51.43582872527, -0.15934548174],[51.43586537339, -0.15927845682],[51.43597986622, -0.15906906225],[51.43640740934, -0.15839579013],[51.43731589410, -0.15729482113],[51.43788871459, -0.15673954643],[51.43929191218, -0.15601872926],[51.44050248538, -0.15525800011],[51.44309208533, -0.15320799063],[51.44346417549, -0.15288690399],[51.44382459397, -0.15258988288],[51.44396898901, -0.15245517014],[51.44438353714, -0.15206841357],[51.44518821290, -0.15135669459],[51.44575393674, -0.15042176196],[51.44598557403, -0.15006198582],[51.44631767627, -0.14966921913],[51.44690886960, -0.14928885266],[51.44760519174, -0.14882348913],[51.44878491675, -0.14812239127],[51.45023971215, -0.14801833466],[51.45113036525, -0.14790054388],[51.45213035975, -0.14788468510],[51.45252302706, -0.14777408804],[51.45277608028, -0.14763761957],[51.45291289260, -0.14754247738],[51.45302682576, -0.14746324535],[51.45327271610, -0.14726618070],[51.45442767343, -0.14615948309],[51.45562537740, -0.14504408674],[51.45716656442, -0.14361486332],[51.45748987360, -0.14333256968],[51.45835819863, -0.14258896895],[51.45953941303, -0.14155869304],[51.46096083011, -0.13942439419],[51.46155583213, -0.13834009330],[51.46175702796, -0.13804197435],[51.46189542247, -0.13784372515],[51.46198727511, -0.13765931801],[51.46204398627, -0.13749879844],[51.46210752827, -0.13729121334],[51.46233917288, -0.13652858340],[51.46290429933, -0.13480019260],[51.46363774002, -0.13281194442],[51.46450650000, -0.13085279815],[51.46472889116, -0.13046392441],[51.46498902795, -0.13010186559],[51.46513427071, -0.12993914613],[51.46516148746, -0.12991496472],[51.46594346407, -0.12922018361],[51.46743488729, -0.12820058934],[51.46800868402, -0.12774877247],[51.46896770502, -0.12661482674],[51.46919150321, -0.12629235553],[51.46989275703, -0.12526927285],[51.47060526807, -0.12433208833],[51.47184748836, -0.12293587152]]",
+            "stopPoints": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUTBC",
+                "name": "Tooting Bec Underground Station",
+                "uri": "/StopPoint/940GZZLUTBC",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUBLM",
+                "name": "Balham Underground Station",
+                "uri": "/StopPoint/940GZZLUBLM",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUCPS",
+                "name": "Clapham South Underground Station",
+                "uri": "/StopPoint/940GZZLUCPS",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUCPC",
+                "name": "Clapham Common Underground Station",
+                "uri": "/StopPoint/940GZZLUCPC",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUCPN",
+                "name": "Clapham North Underground Station",
+                "uri": "/StopPoint/940GZZLUCPN",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUSKW",
+                "name": "Stockwell Underground Station",
+                "uri": "/StopPoint/940GZZLUSKW",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              }
+            ],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "Northern",
+              "directions": [
+                "Mill Hill East Station via Bank"
+              ],
+              "lineIdentifier": {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "northern",
+                "name": "Northern",
+                "uri": "/Line/northern",
+                "type": "Line",
+                "crowding": {
+                  "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+                },
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              "direction": "Outbound"
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "tube",
+            "name": "tube",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "1",
+            "network": "tfl"
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "isDisrupted": false,
+          "hasFixedLocations": true,
+          "scheduledDepartureTime": "2025-12-03T21:29:00",
+          "scheduledArrivalTime": "2025-12-03T21:39:00",
+          "interChangeDuration": "2",
+          "interChangePosition": "AFTER"
+        },
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 9,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "Victoria line to Oxford Circus",
+            "detailed": "Victoria line towards Walthamstow Central",
+            "steps": []
+          },
+          "obstacles": [],
+          "departureTime": "2025-12-03T21:41:00",
+          "arrivalTime": "2025-12-03T21:50:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUSKW",
+            "platformName": "",
+            "icsCode": "1000223",
+            "individualStopId": "9400ZZLUSKW3",
+            "commonName": "Stockwell Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.472014117087,
+            "lon": -0.123341820886
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUOXC",
+            "platformName": "",
+            "icsCode": "1000173",
+            "individualStopId": "9400ZZLUOXC2",
+            "commonName": "Oxford Circus Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.515750166204995,
+            "lon": -0.142313645658
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.47195731532, -0.12316745461],[51.47242760842, -0.12280892905],[51.47289880334, -0.12247654475],[51.47316415656, -0.12224519470],[51.47337105688, -0.12205310519],[51.47351545577, -0.12187207669],[51.47401665927, -0.12135297364],[51.47429707479, -0.12106843310],[51.47471685095, -0.12070947406],[51.47494786357, -0.12056317971],[51.47512189684, -0.12046948220],[51.47548169445, -0.12029585889],[51.47575583158, -0.12018076350],[51.47595133083, -0.12007422798],[51.47610052915, -0.12002446064],[51.47641563677, -0.11994641452],[51.47675176706, -0.11990638431],[51.47702976597, -0.11990316142],[51.47721815433, -0.11991399176],[51.47753275773, -0.11996153854],[51.47870192624, -0.12024468838],[51.47960853092, -0.12050105815],[51.48062146134, -0.12077639781],[51.48108768423, -0.12089721964],[51.48180267697, -0.12107637296],[51.48226951720, -0.12120768895],[51.48283816994, -0.12140179482],[51.48345349836, -0.12166916924],[51.48377498522, -0.12189389275],[51.48399386900, -0.12205139638],[51.48419727019, -0.12221357033],[51.48469746874, -0.12258060825],[51.48472726308, -0.12266666712],[51.48497172752, -0.12307964710],[51.48521475948, -0.12350997412],[51.48588653990, -0.12491743299],[51.48615049841, -0.12547047793],[51.48648085495, -0.12610998936],[51.48771971149, -0.12859588614],[51.48809923388, -0.12948305254],[51.48834183795, -0.13027716576],[51.48856570106, -0.13113139923],[51.48876860122, -0.13200796021],[51.48889068262, -0.13295423469],[51.48892442977, -0.13331166902],[51.48893350111, -0.13339570815],[51.48896477160, -0.13429268847],[51.48898607984, -0.13464138995],[51.48908366048, -0.13623848171],[51.48915081798, -0.13729576566],[51.48922112143, -0.13822328431],[51.48935828033, -0.13917084268],[51.48953386517, -0.13997322944],[51.48978235399, -0.14097288078],[51.49007032494, -0.14185987727],[51.49041586130, -0.14254374208],[51.49094631997, -0.14323580522],[51.49160931132, -0.14369979694],[51.49230498304, -0.14400718424],[51.49274826781, -0.14408944286],[51.49291111565, -0.14412878291],[51.49296666519, -0.14412724716],[51.49360130621, -0.14414670634],[51.49430755029, -0.14407667736],[51.49497604067, -0.14395646094],[51.49534491745, -0.14386008110],[51.49583649698, -0.14365858938],[51.49602067558, -0.14357979401],[51.49620359955, -0.14346719332],[51.49653890685, -0.14323847604],[51.49677220552, -0.14306446926],[51.49692381329, -0.14293724225],[51.49692379539, -0.14293718751],[51.50643639540, -0.14290788750],[51.51575119540, -0.14231928750]]",
+            "stopPoints": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUVXL",
+                "name": "Vauxhall Underground Station",
+                "uri": "/StopPoint/940GZZLUVXL",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUPCO",
+                "name": "Pimlico Underground Station",
+                "uri": "/StopPoint/940GZZLUPCO",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUVIC",
+                "name": "Victoria Underground Station",
+                "uri": "/StopPoint/940GZZLUVIC",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUGPK",
+                "name": "Green Park Underground Station",
+                "uri": "/StopPoint/940GZZLUGPK",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "940GZZLUOXC",
+                "name": "Oxford Circus Underground Station",
+                "uri": "/StopPoint/940GZZLUOXC",
+                "type": "StopPoint",
+                "routeType": "Unknown",
+                "status": "Unknown"
+              }
+            ],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "Victoria",
+              "directions": [
+                "Walthamstow Central Underground Station"
+              ],
+              "lineIdentifier": {
+                "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+                "id": "victoria",
+                "name": "Victoria",
+                "uri": "/Line/victoria",
+                "type": "Line",
+                "crowding": {
+                  "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+                },
+                "routeType": "Unknown",
+                "status": "Unknown"
+              },
+              "direction": "Outbound"
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "tube",
+            "name": "tube",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "1",
+            "network": "tfl"
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "isDisrupted": false,
+          "hasFixedLocations": true,
+          "scheduledDepartureTime": "2025-12-03T21:41:00",
+          "scheduledArrivalTime": "2025-12-03T21:50:00"
+        },
+        {
+          "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Leg, Tfl.Api.Presentation.Entities",
+          "duration": 7,
+          "instruction": {
+            "$type": "Tfl.Api.Presentation.Entities.Instruction, Tfl.Api.Presentation.Entities",
+            "summary": "Walk to W1B 3AG",
+            "detailed": "Walk to W1B 3AG",
+            "steps": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "Regent Street for 42 metres",
+                "turnDirection": "STRAIGHT",
+                "streetName": "Regent Street",
+                "distance": 42,
+                "cumulativeDistance": 42,
+                "skyDirection": 350,
+                "skyDirectionDescription": "North",
+                "cumulativeTravelTime": 35,
+                "latitude": 51.515749481816,
+                "longitude": -0.142270435033,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Continue along ",
+                "trackType": "None",
+                "travelTime": 35
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "for 3 metres",
+                "turnDirection": "LEFT",
+                "streetName": "",
+                "distance": 3,
+                "cumulativeDistance": 46,
+                "skyDirection": 251,
+                "skyDirectionDescription": "West",
+                "cumulativeTravelTime": 58,
+                "latitude": 51.515378973462,
+                "longitude": -0.142155795365,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn left",
+                "trackType": "None",
+                "travelTime": 22
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "on to Regent Street, continue for 10 metres",
+                "turnDirection": "RIGHT",
+                "streetName": "Regent Street",
+                "distance": 10,
+                "cumulativeDistance": 56,
+                "skyDirection": 348,
+                "skyDirectionDescription": "North",
+                "cumulativeTravelTime": 66,
+                "latitude": 51.515387047576006,
+                "longitude": -0.142097816001,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Turn right",
+                "trackType": "None",
+                "travelTime": 8
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.InstructionStep, Tfl.Api.Presentation.Entities",
+                "description": "for 50 metres",
+                "turnDirection": "SLIGHT_LEFT",
+                "streetName": "",
+                "distance": 50,
+                "cumulativeDistance": 107,
+                "skyDirection": 303,
+                "skyDirectionDescription": "NorthWest",
+                "cumulativeTravelTime": 167,
+                "latitude": 51.515287737463,
+                "longitude": -0.142073031581,
+                "pathAttribute": {
+                  "$type": "Tfl.Api.Presentation.Entities.PathAttribute, Tfl.Api.Presentation.Entities"
+                },
+                "descriptionHeading": "Take a slight left",
+                "trackType": "None",
+                "travelTime": 100
+              }
+            ]
+          },
+          "obstacles": [],
+          "departureTime": "2025-12-03T21:50:00",
+          "arrivalTime": "2025-12-03T21:57:00",
+          "departurePoint": {
+            "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+            "naptanId": "940GZZLUOXC",
+            "platformName": "",
+            "icsCode": "1000173",
+            "individualStopId": "9400ZZLUOXC2",
+            "commonName": "Oxford Circus Underground Station",
+            "placeType": "StopPoint",
+            "additionalProperties": [],
+            "lat": 51.515750166204995,
+            "lon": -0.142313645658
+          },
+          "arrivalPoint": {
+            "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+            "commonName": "W1B 3AG",
+            "placeType": "StopPoint",
+            "lat": 51.514955773050005,
+            "lon": -0.141553274057
+          },
+          "path": {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Path, Tfl.Api.Presentation.Entities",
+            "lineString": "[[51.51574987777, -0.14226617904],[51.51537533207, -0.14214939806],[51.51538092233, -0.14213143175],[51.51538651258, -0.14209549914],[51.51529147813, -0.14206854968],[51.51528029760, -0.14204160022],[51.51526911706, -0.14200566761],[51.51524116570, -0.14194278554],[51.51522998515, -0.14190685293],[51.51520203376, -0.14184397086],[51.51519644348, -0.14180803825],[51.51493369960, -0.14171820672],[51.51495577305, -0.14155327406]]",
+            "stopPoints": [],
+            "elevation": []
+          },
+          "routeOptions": [
+            {
+              "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.RouteOption, Tfl.Api.Presentation.Entities",
+              "name": "",
+              "directions": [
+                ""
+              ],
+              "direction": ""
+            }
+          ],
+          "mode": {
+            "$type": "Tfl.Api.Presentation.Entities.Identifier, Tfl.Api.Presentation.Entities",
+            "id": "walking",
+            "name": "walking",
+            "type": "Mode",
+            "routeType": "Unknown",
+            "status": "Unknown",
+            "motType": "100",
+            "network": ""
+          },
+          "disruptions": [],
+          "plannedWorks": [],
+          "distance": 107.0,
+          "isDisrupted": false,
+          "hasFixedLocations": false,
+          "scheduledDepartureTime": "2025-12-03T21:50:00",
+          "scheduledArrivalTime": "2025-12-03T21:57:00"
+        }
+      ],
+      "fare": {
+        "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.JourneyFare, Tfl.Api.Presentation.Entities",
+        "totalCost": 485,
+        "fares": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Fare, Tfl.Api.Presentation.Entities",
+            "lowZone": 0,
+            "highZone": 0,
+            "cost": 175,
+            "isHopperFare": false,
+            "peak": 0,
+            "offPeak": 0,
+            "taps": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTap, Tfl.Api.Presentation.Entities",
+                "atcoCode": "490G00010284",
+                "tapDetails": {
+                  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTapDetails, Tfl.Api.Presentation.Entities",
+                  "modeType": "Bus",
+                  "validationType": "Entry",
+                  "hostDeviceType": "ETM",
+                  "busRouteId": "333",
+                  "nationalLocationCode": 0,
+                  "tapTimestamp": "2025-12-03T21:18:00+00:00"
+                }
+              }
+            ]
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Fare, Tfl.Api.Presentation.Entities",
+            "lowZone": 1,
+            "highZone": 3,
+            "cost": 310,
+            "chargeProfileName": "Z1 PM Counterflow",
+            "isHopperFare": false,
+            "chargeLevel": "Off Peak",
+            "peak": 380,
+            "offPeak": 310,
+            "taps": [
+              {
+                "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTap, Tfl.Api.Presentation.Entities",
+                "atcoCode": "940GZZLUTBY",
+                "tapDetails": {
+                  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTapDetails, Tfl.Api.Presentation.Entities",
+                  "modeType": "Rail",
+                  "validationType": "None",
+                  "hostDeviceType": "Gate",
+                  "nationalLocationCode": 727,
+                  "tapTimestamp": "2025-12-03T21:29:00+00:00"
+                }
+              },
+              {
+                "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTap, Tfl.Api.Presentation.Entities",
+                "atcoCode": "940GZZLUOXC",
+                "tapDetails": {
+                  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareTapDetails, Tfl.Api.Presentation.Entities",
+                  "modeType": "Rail",
+                  "validationType": "None",
+                  "hostDeviceType": "Gate",
+                  "nationalLocationCode": 669,
+                  "tapTimestamp": "2025-12-03T21:50:00+00:00"
+                }
+              }
+            ]
+          }
+        ],
+        "caveats": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareCaveat, Tfl.Api.Presentation.Entities",
+            "text": "<p>Fares between two stations may vary depending on the direction of travel, time of day and day of the week.</p><p>We charge higher fares at the busiest times of the day (usually between 06:30 and 09:30, and between 16:00 and 19:00, Monday to Friday).</p><p>When you pay as you go, you must touch your contactless or Oyster card on a yellow reader at the start and end of your journey.</p><p>Some journeys are charged via Zone 1 regardless of the route taken.</p><p>If your journey avoids Zone 1 and you see a pink card reader when changing trains, touch your contactless or Oyster card on it to pay the right fare.</p>",
+            "type": "allRailModes"
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.FareCaveat, Tfl.Api.Presentation.Entities",
+            "text": "The price shown is a single adult pay as you go fare.",
+            "type": "generic"
+          }
+        ]
+      }
+    }
+  ],
+  "lines": [
+    {
+      "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+      "id": "333",
+      "name": "333",
+      "modeName": "bus",
+      "disruptions": [],
+      "created": "2025-11-27T12:45:09.98Z",
+      "modified": "2025-11-27T12:45:09.98Z",
+      "lineStatuses": [
+        {
+          "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+          "id": 0,
+          "statusSeverity": 10,
+          "statusSeverityDescription": "Good Service",
+          "created": "0001-01-01T00:00:00",
+          "validityPeriods": []
+        }
+      ],
+      "routeSections": [],
+      "serviceTypes": [
+        {
+          "$type": "Tfl.Api.Presentation.Entities.LineServiceTypeInfo, Tfl.Api.Presentation.Entities",
+          "name": "Regular",
+          "uri": "/Line/Route?ids=333&serviceTypes=Regular"
+        }
+      ],
+      "crowding": {
+        "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+      }
+    },
+    {
+      "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+      "id": "57",
+      "name": "57",
+      "modeName": "bus",
+      "disruptions": [],
+      "created": "2025-11-27T12:45:09.997Z",
+      "modified": "2025-11-27T12:45:09.997Z",
+      "lineStatuses": [
+        {
+          "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+          "id": 0,
+          "statusSeverity": 10,
+          "statusSeverityDescription": "Good Service",
+          "created": "0001-01-01T00:00:00",
+          "validityPeriods": []
+        }
+      ],
+      "routeSections": [],
+      "serviceTypes": [
+        {
+          "$type": "Tfl.Api.Presentation.Entities.LineServiceTypeInfo, Tfl.Api.Presentation.Entities",
+          "name": "Regular",
+          "uri": "/Line/Route?ids=57&serviceTypes=Regular"
+        }
+      ],
+      "crowding": {
+        "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+      }
+    },
+    {
+      "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+      "id": "g1",
+      "name": "G1",
+      "modeName": "bus",
+      "disruptions": [],
+      "created": "2025-11-27T12:45:09.997Z",
+      "modified": "2025-11-27T12:45:09.997Z",
+      "lineStatuses": [
+        {
+          "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+          "id": 0,
+          "statusSeverity": 10,
+          "statusSeverityDescription": "Good Service",
+          "created": "0001-01-01T00:00:00",
+          "validityPeriods": []
+        }
+      ],
+      "routeSections": [],
+      "serviceTypes": [
+        {
+          "$type": "Tfl.Api.Presentation.Entities.LineServiceTypeInfo, Tfl.Api.Presentation.Entities",
+          "name": "Regular",
+          "uri": "/Line/Route?ids=G1&serviceTypes=Regular"
+        }
+      ],
+      "crowding": {
+        "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+      }
+    },
+    {
+      "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+      "id": "northern",
+      "name": "Northern",
+      "modeName": "tube",
+      "disruptions": [],
+      "created": "2025-11-27T12:45:09.98Z",
+      "modified": "2025-11-27T12:45:09.98Z",
+      "lineStatuses": [
+        {
+          "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+          "id": 0,
+          "statusSeverity": 10,
+          "statusSeverityDescription": "Good Service",
+          "created": "0001-01-01T00:00:00",
+          "validityPeriods": []
+        }
+      ],
+      "routeSections": [],
+      "serviceTypes": [
+        {
+          "$type": "Tfl.Api.Presentation.Entities.LineServiceTypeInfo, Tfl.Api.Presentation.Entities",
+          "name": "Regular",
+          "uri": "/Line/Route?ids=Northern&serviceTypes=Regular"
+        },
+        {
+          "$type": "Tfl.Api.Presentation.Entities.LineServiceTypeInfo, Tfl.Api.Presentation.Entities",
+          "name": "Night",
+          "uri": "/Line/Route?ids=Northern&serviceTypes=Night"
+        }
+      ],
+      "crowding": {
+        "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+      }
+    },
+    {
+      "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+      "id": "victoria",
+      "name": "Victoria",
+      "modeName": "tube",
+      "disruptions": [],
+      "created": "2025-11-27T12:45:09.98Z",
+      "modified": "2025-11-27T12:45:09.98Z",
+      "lineStatuses": [
+        {
+          "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+          "id": 0,
+          "statusSeverity": 10,
+          "statusSeverityDescription": "Good Service",
+          "created": "0001-01-01T00:00:00",
+          "validityPeriods": []
+        }
+      ],
+      "routeSections": [],
+      "serviceTypes": [
+        {
+          "$type": "Tfl.Api.Presentation.Entities.LineServiceTypeInfo, Tfl.Api.Presentation.Entities",
+          "name": "Regular",
+          "uri": "/Line/Route?ids=Victoria&serviceTypes=Regular"
+        },
+        {
+          "$type": "Tfl.Api.Presentation.Entities.LineServiceTypeInfo, Tfl.Api.Presentation.Entities",
+          "name": "Night",
+          "uri": "/Line/Route?ids=Victoria&serviceTypes=Night"
+        }
+      ],
+      "crowding": {
+        "$type": "Tfl.Api.Presentation.Entities.Crowding, Tfl.Api.Presentation.Entities"
+      }
+    }
+  ],
+  "stopMessages": [],
+  "recommendedMaxAgeMinutes": 5,
+  "searchCriteria": {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.SearchCriteria, Tfl.Api.Presentation.Entities",
+    "dateTime": "2025-12-03T22:00:00",
+    "dateTimeType": "Arriving",
+    "timeAdjustments": {
+      "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.TimeAdjustments, Tfl.Api.Presentation.Entities",
+      "earliest": {
+        "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.TimeAdjustment, Tfl.Api.Presentation.Entities",
+        "date": "20251203",
+        "time": "0300",
+        "timeIs": "arriving",
+        "uri": "/journey/journeyresults/sw16%206sh/to/w1b%203ag?date=20251203&time=0300&timeIs=arriving"
+      },
+      "earlier": {
+        "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.TimeAdjustment, Tfl.Api.Presentation.Entities",
+        "date": "20251203",
+        "time": "2147",
+        "timeIs": "arriving",
+        "uri": "/journey/journeyresults/sw16%206sh/to/w1b%203ag?date=20251203&time=2147&timeIs=arriving"
+      },
+      "later": {
+        "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.TimeAdjustment, Tfl.Api.Presentation.Entities",
+        "date": "20251203",
+        "time": "2215",
+        "timeIs": "arriving",
+        "uri": "/journey/journeyresults/sw16%206sh/to/w1b%203ag?date=20251203&time=2215&timeIs=arriving"
+      },
+      "latest": {
+        "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.TimeAdjustment, Tfl.Api.Presentation.Entities",
+        "date": "20251204",
+        "time": "0300",
+        "timeIs": "arriving",
+        "uri": "/journey/journeyresults/sw16%206sh/to/w1b%203ag?date=20251204&time=0300&timeIs=arriving"
+      }
+    }
+  },
+  "journeyVector": {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.JourneyVector, Tfl.Api.Presentation.Entities",
+    "from": "SW166SH",
+    "to": "W1B3AG",
+    "via": "",
+    "uri": "/journey/journeyresults/sw16%206sh/to/w1b%203ag?date=20251203&time=2200&timeis=arriving"
+  }
+}

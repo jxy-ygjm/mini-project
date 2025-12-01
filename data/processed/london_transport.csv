@@ -1,0 +1,33 @@
+duration,legs,totalCost,zonePass,firstTransport,weekday,peak,postcode,distance,north
+39,4,485,2,Rapid Transit,False,False,EN1 1BA,14.99,True
+68,4,340,3,Bus,False,False,IG7 4EH,20.1,True
+46,5,485,2,Bus,True,False,SW16 6SH,10.01,False
+30,5,455,0,Bus,False,True,SE5 0RR,5.01,False
+40,4,380,2,Rapid Transit,True,True,NW4 3AF,10.0,True
+34,5,290,1,Bus,False,False,NW3 1NG,5.01,True
+41,4,310,2,Rapid Transit,False,True,NW4 3AF,10.0,True
+54,5,975,5,Bus,False,False,BR2 8BF,19.99,False
+39,4,485,2,Rapid Transit,True,False,EN1 1BA,14.99,True
+41,5,310,2,Bus,False,False,NW4 3AF,10.0,True
+35,5,465,1,Bus,False,True,NW3 1NG,5.01,True
+48,5,555,2,Bus,True,True,SW16 6SH,10.01,False
+30,5,455,0,Bus,True,False,SE5 0RR,5.01,False
+58,5,1125,4,Bus,True,True,CR0 6DY,15.0,False
+57,5,895,4,Bus,False,True,BR2 8BF,19.99,False
+35,5,465,0,Bus,True,True,SE5 0RR,5.01,False
+57,5,895,4,Bus,False,True,CR0 6DY,15.0,False
+40,4,310,2,Rapid Transit,True,False,NW4 3AF,10.0,True
+51,5,485,2,Bus,False,False,SW16 6SH,10.01,False
+33,4,290,1,Rapid Transit,True,False,NW3 1NG,5.01,True
+38,4,485,2,Rapid Transit,False,True,EN1 1BA,14.99,True
+56,5,855,3,Bus,False,False,CR0 6DY,15.0,False
+45,5,485,2,Bus,False,True,SW16 6SH,10.01,False
+57,5,1125,4,Bus,True,True,BR2 8BF,19.99,False
+67,4,340,3,Bus,True,False,IG7 4EH,20.1,True
+69,6,460,3,Bus,True,True,IG7 4EH,20.1,True
+55,5,895,4,Bus,True,False,BR2 8BF,19.99,False
+30,5,525,1,Bus,True,True,NW3 1NG,5.01,True
+42,4,520,4,Rapid Transit,True,True,EN1 1BA,14.99,True
+30,5,455,0,Bus,False,False,SE5 0RR,5.01,False
+55,5,855,3,Bus,True,False,CR0 6DY,15.0,False
+70,4,515,3,Bus,False,True,IG7 4EH,20.1,True
